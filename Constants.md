@@ -2,7 +2,7 @@ Math constants are provided under the header `#include <ez/math/constants.hpp>`
 
 Name of Constant | C++ function
 ---------------- | ------------
-$\pi$ | `ez::pi<float>()`
+Pi | `ez::pi<float>()`
 Half Pi | `ez::half_pi<float>()`
 Quarter Pi | `ez::quarter_pi<float>()`
 Sixth Pi | `ez::sixth_pi<float>()`
