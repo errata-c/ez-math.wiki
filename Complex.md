@@ -19,6 +19,7 @@ T glm::dot(const glm::tcomplex<T>& lh, const glm::vec<2, T>& rh) noexcept
 ```
 Computes the dot product between a complex number and a 2d vector.
 
+---
 
 ```cpp
 template<typename T>
