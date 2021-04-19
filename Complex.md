@@ -5,7 +5,7 @@ All the added functions follow the conventions established by `glm::quat` quater
 Provides functions to compute dot products, calculate the length of complex numbers, normalize complex numbers, calculate the conjugate, the inverse, angle, exponential, square root, log and power.
 
 ---
-
+### glm::dot
 ```cpp
 template<typename T> 
 T glm::dot(const glm::tcomplex<T>& lh, const glm::tcomplex<T>& rh) noexcept
@@ -13,7 +13,7 @@ T glm::dot(const glm::tcomplex<T>& lh, const glm::tcomplex<T>& rh) noexcept
 Computes the dot product between the two complex numbers, interpreting them as 2d vectors.
 
 ---
-
+### glm::dot
 ```cpp
 template<typename T>
 T glm::dot(const glm::tcomplex<T>& lh, const glm::vec<2, T>& rh) noexcept
@@ -21,7 +21,7 @@ T glm::dot(const glm::tcomplex<T>& lh, const glm::vec<2, T>& rh) noexcept
 Computes the dot product between a complex number and a 2d vector.
 
 ---
-#### glm::dot
+### glm::dot
 ```cpp
 template<typename T>
 T glm::dot(const glm::vec<2, T>& lh, const glm::tcomplex<T>& rh) noexcept
