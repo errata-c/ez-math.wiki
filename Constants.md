@@ -1,5 +1,5 @@
 Math constants are provided under the header `#include <ez/math/constants.hpp>`
-The constants are:
+
 Name of Constant | C++ function
 ---------------- | ------------
 Pi | `ez::pi<float>()`
