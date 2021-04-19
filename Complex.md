@@ -3,6 +3,7 @@ Adds an alias for the standard library `std::complex` class, and integrates it w
 All the added functions follow the conventions established by `glm::quat` quaternion class.
 
 Provides functions to compute dot products, calculate the length of complex numbers, normalize complex numbers, calculate the conjugate, the inverse, angle, exponential, square root, log and power.
+
 ---
 
 ```cpp
